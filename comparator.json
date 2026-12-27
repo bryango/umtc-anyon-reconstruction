@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "UMTC.rt_iff_ofCStar",
+    "UMTC.rt_reconstruct_ofCStar",
+    "UMTC.braid_iff_ofCStar",
+    "UMTC.rt_iff",
+    "UMTC.surgery_partition_iff",
+    "UMTC.braid_iff",
+    "UMTC.blackboard_iff",
+    "UMTC.kirby_invariant",
+    "UMTC.realize_contraction",
+    "UMTC.realize_unmarked_contraction",
+    "UMTC.realize_link_moment",
+    "UMTC.fusion_coordinates",
+    "UMTC.present_by_braids"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
